@@ -443,3 +443,10 @@ code {
     color: var(--accent);
   }
 }
+
+.edu-note {
+  display: block;
+  margin-top: 0.25rem;
+  color: var(--text);
+  font-size: 0.85rem;
+}

@@ -17,7 +17,7 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Cody Clark",
-    "jobTitle": "Software Engineer — Backend & Platform",
+    "jobTitle": "Senior Software Engineer — Backend / Platform / Data",
     "url": "https://codyevanclark.com/",
     "address": { "@type": "PostalAddress", "addressLocality": "Roma", "addressRegion": "TX", "addressCountry": "US" },
     "sameAs": [
@@ -68,7 +68,7 @@
           <img src="assets/cody.jpg" alt="Portrait of Cody Clark" id="myImg" width="360" height="540">
         </section>
         <div class="col-lg-6 align-self-center py-4 py-lg-0 hero-copy">
-          <p class="eyebrow">Software Engineer — Backend &amp; Platform</p>
+          <p class="eyebrow">Senior Software Engineer &middot; Backend / Platform / Data</p>
           <h1 class="hero-name">Cody Clark</h1>
           <p class="hero-lede">I build and stabilize production systems: zero-downtime data migrations, concurrency-safe backends, and compliance-minded data pipelines.</p>
           <p class="status"><span class="status-dot" aria-hidden="true"></span>Open to backend &amp; platform roles &middot; Roma, TX &middot; Remote</p>
@@ -105,8 +105,8 @@
         <span class="col-lg-3"></span>
         <div class="col-lg-6">
           <h2 class="section-title text-center">About</h2>
-          <p>Backend engineer with 6+ years across high-traffic platforms and large-scale data migration. I specialize in zero-downtime migrations, platform stability, and production reliability using AWS, TypeScript, Python, and PostgreSQL.</p>
-          <p>My work has spanned regulated industries: iGaming under GDPR, a hospital network under HIPAA, and financial services. I like owning a problem end to end, from modernizing a data layer to closing an actively exploited security hole to training the AI models a product depends on.</p>
+          <p>Software engineer with 6+ years of experience building, modernizing, and operating production systems across backend, platform, data, and selective frontend work. I'm known for owning ambiguous technical work end to end, especially database modernization, concurrency-safe services, production diagnostics, developer tooling, and regulated data systems.</p>
+          <p>My work has spanned regulated industries: iGaming under GDPR, a hospital network under HIPAA, and financial services. The range runs from modernizing a data layer to closing an actively exploited security hole to training the AI models a product depends on.</p>
           <p>What I want next is a team: shared, production-critical systems where design review and collective ownership are part of the job.</p>
         </div>
         <span class="col-lg-3"></span>
@@ -125,30 +125,31 @@
           <article class="job">
             <h3 class="job-title">Software Engineer II, Backend &amp; Platform Stability</h3>
             <p class="job-meta"><span class="company">Roobet</span> &middot; Remote &middot; 03/2024 – 05/2026</p>
-            <p class="job-frame">Backend and platform stability for a high-traffic, GDPR-regulated iGaming platform.</p>
+            <p class="job-frame">Backend data, authorization, reliability, developer tooling, observability, release engineering, infrastructure configuration, and React/TSX work for a high-traffic, EU-regulated iGaming platform.</p>
             <ul>
-              <li>Led a zero-downtime migration of 13 collections, each holding hundreds of thousands of user records, from RethinkDB to MongoDB under GDPR. The platform needed every record continuously active, and downtime came to 0 seconds.</li>
-              <li>Hardened a previously exploited game-seed reveal vector, where a race condition could expose a seed and let users predict game outcomes. The fix combined a Prometheus-monitored fetch layer with Cloudflare IP tracking and device fingerprinting, blocking the exploit and surfacing endpoint abuse.</li>
-              <li>Designed an ioredis-backed mutex locking system that eliminated race conditions across concurrent transactions in revenue-critical betting flows.</li>
-              <li>Refactored a string-based admin RBAC system into a strongly-typed TypeScript structure that enables request-level GraphQL permission checks, and enforced codebase-wide TypeScript and ESLint rules that cut runtime compilation incidents.</li>
-              <li>Consolidated 9 in-house games into a unified monorepo with automated Changesets versioning, and re-architected GitHub Actions with parallel quality gates and dependency caching, cutting build times by about 2 minutes per pull request.</li>
-              <li>Improved the local development environment by emulating a Kubernetes pod structure with Tilt, so developers deploy locally exactly as production does.</li>
+              <li>Led staged zero-downtime migrations of 13 RethinkDB collections, each holding hundreds of thousands of user records, into MongoDB under GDPR. The process used schema creation, dual writes, backfills, read cutovers, migration jobs, validation, and legacy-table removal while keeping continuously active records available.</li>
+              <li>Consolidated Redis client usage and migrated caches and distributed mutex locking to ioredis/Redis, later supporting Valkey-backed cutovers. This eliminated race conditions across concurrent, revenue-critical betting transactions.</li>
+              <li>Re-architected RBAC around type-safe resource/action pairs and request-level GraphQL authorization, then extended the React/TSX admin application to support GraphQL-based rules and immutable role/policy slugs.</li>
+              <li>Closed an actively exploited game-seed reveal race condition and expanded production diagnostics through monitored outbound requests, Prometheus metrics, Cloudflare ingress context, and device-fingerprinting signals for endpoint-abuse detection.</li>
+              <li>Rebuilt local development from a basic Node.js workflow into a production-aligned Docker Compose and Tilt environment, coordinating application and worker instances with databases, Redis, RabbitMQ, and dnsmasq proxy emulation to mirror production endpoints and service behavior.</li>
+              <li>Created and evolved a shared monorepo for 9 in-house games with Changesets/Turborepo release tooling, GitHub Actions workflows, local package publishing and hot reload, and coordinated frontend integration, cutting pull-request build time by about 2 minutes.</li>
+              <li>Added and maintained operational safeguards across Prometheus/Datadog monitoring, migration and cron-job health, unmanaged Mongo collection detection, and house-game hash availability. Also contributed Terraform/Cloudflare and Helm/Kubernetes migration-job configuration.</li>
             </ul>
             <p class="tags">
-              <span class="chip">TypeScript</span><span class="chip">GraphQL</span><span class="chip">MongoDB</span><span class="chip">RethinkDB</span><span class="chip">Redis</span><span class="chip">Prometheus</span><span class="chip">Cloudflare</span><span class="chip">GitHub Actions</span><span class="chip">Tilt</span>
+              <span class="chip">TypeScript</span><span class="chip">GraphQL</span><span class="chip">MongoDB</span><span class="chip">RethinkDB</span><span class="chip">Redis/Valkey</span><span class="chip">React</span><span class="chip">Tilt</span><span class="chip">RabbitMQ</span><span class="chip">Prometheus</span><span class="chip">Terraform</span><span class="chip">GitHub Actions</span>
             </p>
           </article>
 
           <article class="job">
             <h3 class="job-title">Software Engineer II, Backend &amp; AI Platform</h3>
             <p class="job-meta"><span class="company">Evolon</span> &middot; Remote &middot; 11/2021 – 03/2024</p>
-            <p class="job-frame">Backend and AI platform work for a nationwide video-analytics product.</p>
+            <p class="job-frame">Production AI video analytics services, camera-ingestion infrastructure, reporting systems, and AWS-backed APIs used across a nationwide deployment.</p>
             <ul>
-              <li>Trained and validated AI video models for nationwide people and vehicle detection across day/night, weather, and indoor/outdoor conditions. I was the sole owner of the thermal imaging model, which improved motion-detection accuracy by 9%.</li>
-              <li>Owned monitoring, database management, and request routing for a camera ingestion pipeline handling 3,000+ cameras streaming around the clock, each with its own validation and settings structure driving per-user alerts.</li>
-              <li>Modernized a legacy TypeScript REST API into an AWS S3/Lambda microservice with single-file, chunked, and URL-based ingestion, cutting parallel container costs by about $1,000 a month and eliminating on-disk memory overflow incidents.</li>
-              <li>Co-led backend development of a customer-facing platform linking diverse camera types to the AWS ingestion pipeline, shipping with positive feedback on usability and metric visibility.</li>
-              <li>Automated the PostgreSQL reporting pipeline from a manual Python process into scheduled stored procedures tracking ingestion, sales, and costs. This contributed to a 14% sales increase and enabled a per-clip to per-camera pricing shift.</li>
+              <li>Trained and validated people and vehicle detection models across day/night, weather, and indoor/outdoor conditions. I solely owned the thermal imaging model and improved motion-detection accuracy by 9%.</li>
+              <li>Modernized a legacy TypeScript REST API into an AWS S3/Lambda ingestion service supporting single-file, chunked, and URL-based uploads, cutting parallel container costs by about $1,000 a month and eliminating on-disk memory overflow incidents.</li>
+              <li>Owned monitoring, database management, and request routing for a camera ingestion pipeline supporting 3,000+ always-on cameras, each with individualized validation and settings that drove user alerts.</li>
+              <li>Co-led backend development of a customer-facing camera-management platform linked to the AWS ingestion pipeline, shipping with positive customer feedback on usability and operational metric visibility.</li>
+              <li>Replaced a manual Python reporting process with scheduled PostgreSQL stored procedures for ingestion, sales, and cost reporting. This contributed to a 14% sales increase and enabled a shift from per-clip to per-camera pricing.</li>
             </ul>
             <p class="tags">
               <span class="chip">TypeScript</span><span class="chip">Python</span><span class="chip">AWS Lambda</span><span class="chip">S3</span><span class="chip">PostgreSQL</span><span class="chip">Prometheus</span><span class="chip">AI/ML</span>
@@ -158,11 +159,11 @@
           <article class="job">
             <h3 class="job-title">Software Developer, Data Migration &amp; ETL</h3>
             <p class="job-meta"><span class="company">TEKsystems Global Services</span> &middot; Remote &middot; 09/2020 – 09/2021</p>
-            <p class="job-frame">Data migration and ETL for healthcare and financial-services clients.</p>
+            <p class="job-frame">Compliant data-migration and ETL modernization for healthcare and financial-services clients across Java, Python, AWS, PostgreSQL, Snowflake, Redshift, and Netezza.</p>
             <ul>
-              <li>Independently built a Java migration utility moving hospital-network data from Netezza to Amazon Redshift under HIPAA compliance, with encryption in transit and hash-based integrity validation against the source tables.</li>
-              <li>Developed a Python AWS Lambda pipeline for daily financial scrapes into Snowflake, engineered as a cost-reducing replacement for an Informatica PowerCenter workflow.</li>
-              <li>Converted hundreds of Java validation methods into PostgreSQL stored procedures, authoring ANTLR parsing rules for edge cases.</li>
+              <li>Independently built a Java migration utility for a major hospital network, moving Netezza data to Amazon Redshift under HIPAA-compliant procedures with encryption in transit and hash-based integrity validation against source tables.</li>
+              <li>Developed a Python AWS Lambda pipeline for daily financial-data scrapes into Snowflake as a cost-reducing modernization path away from an Informatica PowerCenter workflow.</li>
+              <li>Converted hundreds of Java validation methods into PostgreSQL stored procedures within a multi-engineer migration effort, including ANTLR parsing rules for edge cases that mapped Java patterns to database-native validation logic.</li>
             </ul>
             <p class="tags">
               <span class="chip">Java</span><span class="chip">Python</span><span class="chip">AWS Lambda</span><span class="chip">Snowflake</span><span class="chip">Redshift</span><span class="chip">Netezza</span><span class="chip">ANTLR</span><span class="chip">HIPAA</span>
@@ -171,9 +172,10 @@
 
           <article class="job job-compact">
             <h3 class="job-title">Teaching Assistant &amp; Substitute Instructor</h3>
-            <p class="job-meta"><span class="company">2U (edX)</span> &middot; Dallas, TX &middot; 06/2019 – 01/2022</p>
-            <p>Taught JavaScript, APIs, OOP, testing, Git, React, MySQL, MongoDB, and Python, and achieved the highest cohort retention rates for 3 years.</p>
+            <p class="job-meta"><span class="company">2U (edX)</span> &middot; Dallas, TX / Remote &middot; 06/2019 – 01/2022</p>
+            <p>Taught JavaScript, APIs, OOP, testing, Git, React, Material UI, MySQL, MongoDB, Python, Pandas, and data transformation, and achieved the highest retention rates among assigned cohorts for 3 years.</p>
           </article>
+
         </div>
         <span class="col-lg-2"></span>
       </div>
@@ -191,18 +193,21 @@
           <article class="job">
             <h3 class="job-title">The Outpost Games</h3>
             <p class="job-meta"><span class="company">Full-stack project</span> &middot; Live in production &middot; Rio Grande City, TX</p>
-            <p class="job-frame">A production Vue 3 and Node/Express app for a local trading-card-game shop, with an admin panel built on top of the shop's live Square POS.</p>
+            <p class="job-frame">I built and operate a production Vue 3 and Node/Express application for a local trading-card-game shop, with an admin panel built on top of the shop's live Square POS.</p>
             <ul>
               <li>Redis-backed admin panel with a live Square POS integration covering catalog, inventory, and sales reporting.</li>
-              <li>Automated monthly inventory export (xlsx) emailed through Gmail SMTP.</li>
-              <li>Deployed as a single container on Fly.io behind Cloudflare.</li>
-              <li>Square API workarounds discovered against a live account: a custom <code>outpost_unit_cost</code> attribute for cost of goods (Square has no such field), a fix for Square appending images instead of prepending them, and sandbox/production credential routing.</li>
+              <li>Automated monthly inventory exports (xlsx) emailed through Gmail SMTP.</li>
+              <li>Docker deployment as a single container on Fly.io, with Cloudflare at the edge.</li>
+              <li>Production Square API workarounds discovered against a live account when documented behavior was insufficient: a custom <code>outpost_unit_cost</code> attribute for cost of goods (Square has no such field), a fix for Square appending images instead of prepending them, and sandbox/production credential routing.</li>
               <li>Preview-by-default maintenance scripts that only write with <code>--apply</code>, and an ESLint, Prettier, and type-check gate before every deploy.</li>
             </ul>
             <p class="tags">
               <span class="chip">Vue 3</span><span class="chip">TypeScript</span><span class="chip">Vite</span><span class="chip">Tailwind</span><span class="chip">Pinia</span><span class="chip">Node/Express</span><span class="chip">Redis</span><span class="chip">Square API</span><span class="chip">Docker</span><span class="chip">Fly.io</span><span class="chip">Cloudflare</span>
             </p>
-            <p class="mb-0"><a class="btn-p1 btn-p1-primary" href="https://outpostgamesrgv.com" target="_blank" rel="noopener noreferrer">Visit the live site</a></p>
+            <p class="mb-0 hero-actions">
+              <a class="btn-p1 btn-p1-primary" href="https://outpostgamesrgv.com" target="_blank" rel="noopener noreferrer">Visit the live site</a>
+              <a class="btn-p1" href="https://github.com/codyclark2119/outpost_games" target="_blank" rel="noopener noreferrer">Source on GitHub</a>
+            </p>
           </article>
         </div>
         <span class="col-lg-2"></span>
@@ -229,11 +234,13 @@
           </div>
           <dl class="skill-groups">
             <div class="skill-group"><dt>Languages</dt><dd>TypeScript, JavaScript, Python, Java, SQL</dd></div>
-            <div class="skill-group"><dt>Architecture &amp; Data</dt><dd>Distributed systems, REST, GraphQL, event-driven services, ETL, database migration, schema design</dd></div>
-            <div class="skill-group"><dt>Databases</dt><dd>PostgreSQL, MongoDB, Redis (ioredis), RethinkDB, Snowflake, Amazon Redshift, Netezza</dd></div>
-            <div class="skill-group"><dt>Cloud &amp; Delivery</dt><dd>AWS (Lambda, S3), Docker, Cloudflare, GitHub Actions, monorepo (Changesets), Tilt</dd></div>
-            <div class="skill-group"><dt>Observability &amp; Compliance</dt><dd>Datadog, Prometheus, GDPR, HIPAA, encryption in transit, integrity validation</dd></div>
-            <div class="skill-group"><dt>AI/ML</dt><dd>Model training and validation, AI-assisted development (Claude Code)</dd></div>
+            <div class="skill-group"><dt>Backend &amp; Architecture</dt><dd>Node.js, Express, REST APIs, GraphQL, distributed systems, event-driven services, microservices, WebSockets / Socket.IO, concurrency control, RBAC, schema design</dd></div>
+            <div class="skill-group"><dt>Frontend</dt><dd>React, Vue 3; Material UI and Pandas (instructional)</dd></div>
+            <div class="skill-group"><dt>Data &amp; Databases</dt><dd>PostgreSQL, MongoDB, Redis / ioredis, Valkey, RethinkDB, Snowflake, Amazon Redshift, Netezza, ETL, database migration, stored procedures</dd></div>
+            <div class="skill-group"><dt>Platform &amp; Delivery</dt><dd>AWS Lambda, Amazon S3, Docker, Docker Compose, Kubernetes, Helm, Tilt, Terraform, Cloudflare, GitHub Actions, CI/CD, Turborepo, monorepos, Changesets</dd></div>
+            <div class="skill-group"><dt>Messaging &amp; Observability</dt><dd>RabbitMQ, Prometheus, Datadog, production monitoring, migration/cron health checks, device fingerprinting</dd></div>
+            <div class="skill-group"><dt>Security &amp; Compliance</dt><dd>GDPR, HIPAA, encryption in transit, integrity validation, request-level authorization</dd></div>
+            <div class="skill-group"><dt>AI/ML &amp; Tooling</dt><dd>Model training and validation, video analytics, thermal imaging models, AI-assisted development (Claude Code)</dd></div>
           </dl>
         </div>
         <span class="col-lg-1"></span>
@@ -247,11 +254,14 @@
       <div class="row page-load">
         <span class="col-lg-3"></span>
         <div class="col-lg-6">
-          <h2 class="section-title text-center">Education</h2>
+          <h2 class="section-title text-center">Education &amp; Leadership</h2>
           <ul class="edu">
-            <li><span class="edu-name">B.A.T., Computer and Information Technologies</span><span class="edu-meta">South Texas College &middot; expected 12/2027</span></li>
-            <li><span class="edu-name">A.A.S., Computer Science</span><span class="edu-meta">South Texas College &middot; 2026</span></li>
-            <li><span class="edu-name">Certificate, Full-Stack Web Development</span><span class="edu-meta">Southern Methodist University &middot; 2018</span></li>
+            <li><span class="edu-name">Bachelor of Applied Technology, Computer and Information Technologies</span><span class="edu-meta">South Texas College &middot; expected 12/2027</span></li>
+            <li><span class="edu-name">Associate of Applied Science, Computer Science</span><span class="edu-meta">South Texas College &middot; 2026</span></li>
+            <li><span class="edu-name">Full-Stack Web Development Certificate</span><span class="edu-meta">Southern Methodist University &middot; 2018</span></li>
+            <li><span class="edu-name">Google IT Automation with Python Professional Certificate</span></li>
+            <li><span class="edu-name">Google Cybersecurity Professional Certificate</span></li>
+            <li><span class="edu-name">Computer Information and Technologies Program Advisory Committee</span><span class="edu-meta">South Texas College &middot; Committee Member &middot; 08/2023 – Present</span><span class="edu-note">Advises on curriculum technologies and shares current industry perspective with students preparing for software and technology careers.</span></li>
           </ul>
         </div>
         <span class="col-lg-3"></span>
@@ -266,7 +276,7 @@
         <span class="col-lg-2"></span>
         <div class="col-lg-8 text-center">
           <h2 class="section-title">Interests</h2>
-          <p>Magic: The Gathering and other card and roleplaying games, anime and manga, sci-fi and fantasy, writing, making music, cooking, and going on walks with my wife and son, plus a houseful of pets (Emma the sheep, dogs Duke and Zeke, and cats Nekomamushi and Gray).</p>
+          <p>Tabletop and card games (Magic: The Gathering, Dungeons &amp; Dragons), Stardew Valley and Rock Band, manga (especially One Piece) and anime, writing, making music, cooking, and going on walks with my wife and son, plus a houseful of pets (Emma the sheep, dogs Duke and Zeke, and cats Nekomamushi and Gray).</p>
           <p class="quote">&ldquo;Change is the law of life, and those who look only to the past or present are certain to miss the future.&rdquo; <span class="quote-by">&mdash; John F. Kennedy</span></p>
         </div>
         <span class="col-lg-2"></span>
