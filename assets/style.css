@@ -661,3 +661,15 @@ code {
     margin-right: auto;
   }
 }
+
+/* Stop iOS from restyling dates and numbers as links */
+a[x-apple-data-detectors],
+.job-meta a {
+  color: inherit !important;
+  text-decoration: none !important;
+  font: inherit !important;
+}
+
+.job-meta {
+  -webkit-text-size-adjust: 100%;
+}
