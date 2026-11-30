@@ -206,12 +206,12 @@
           <h4 class="sub-title">The approach</h4>
           <p>Each collection went through the same staged process, so any step could be checked before the next one began.</p>
           <ol class="steps">
-            <li><span class="step-name">Schema</span><span class="step-desc">Create the MongoDB schema and target collection.</span></li>
-            <li><span class="step-name">Dual writes</span><span class="step-desc">Write every change to both stores so new data lands in both.</span></li>
-            <li><span class="step-name">Backfill</span><span class="step-desc">Migration jobs copy existing records into MongoDB.</span></li>
-            <li><span class="step-name">Validate</span><span class="step-desc">Check the new store against the source before trusting it.</span></li>
-            <li><span class="step-name">Read cutover</span><span class="step-desc">Move reads to MongoDB while the legacy path still exists.</span></li>
-            <li><span class="step-name">Retire</span><span class="step-desc">Remove the legacy table once nothing depends on it.</span></li>
+            <li><span class="step-name">Schema.</span> <span class="step-desc">Create the MongoDB schema and target collection.</span></li>
+            <li><span class="step-name">Dual writes.</span> <span class="step-desc">Write every change to both stores so new data lands in both.</span></li>
+            <li><span class="step-name">Backfill.</span> <span class="step-desc">Migration jobs copy existing records into MongoDB.</span></li>
+            <li><span class="step-name">Validate.</span> <span class="step-desc">Check the new store against the source before trusting it.</span></li>
+            <li><span class="step-name">Read cutover.</span> <span class="step-desc">Move reads to MongoDB while the legacy path still exists.</span></li>
+            <li><span class="step-name">Retire.</span> <span class="step-desc">Remove the legacy table once nothing depends on it.</span></li>
           </ol>
           <p>Around the process, I added operational safeguards: monitoring for migration and cron-job health in Prometheus and Datadog, plus detection of unmanaged Mongo collections, so drift would surface as an alert rather than as a surprise.</p>
 
@@ -319,9 +319,9 @@
         <div class="col-lg-8 text-center">
           <h2 class="section-title">Beyond the Code</h2>
           <div class="row g-3 photo-grid">
-            <figure class="col-md-4 col-12"><img src="assets/life/emma.jpg" alt="Cody holding Emma, a black-and-white lamb" width="720" height="720"><figcaption>Emma the sheep, as a lamb</figcaption></figure>
-            <figure class="col-md-4 col-6"><img src="assets/life/neko.jpg" alt="Neko, a tabby cat, napping between two laptops" width="720" height="720"><figcaption>Neko, supervising a pairing session</figcaption></figure>
-            <figure class="col-md-4 col-6"><img src="assets/life/gray.jpg" alt="Gray, a gray cat, sitting on a new monitor still in its box" width="720" height="720"><figcaption>Gray and her 4K pillow</figcaption></figure>
+            <figure class="col-sm-4 col-12"><img src="assets/life/emma.jpg" alt="Cody holding Emma, a black-and-white lamb" width="720" height="720"><figcaption>Emma the sheep, as a lamb</figcaption></figure>
+            <figure class="col-sm-4 col-12"><img src="assets/life/neko.jpg" alt="Neko, a tabby cat, napping between two laptops" width="720" height="720"><figcaption>Neko, supervising a pairing session</figcaption></figure>
+            <figure class="col-sm-4 col-12"><img src="assets/life/gray.jpg" alt="Gray, a gray cat, sitting on a new monitor still in its box" width="720" height="720"><figcaption>Gray and her 4K pillow</figcaption></figure>
           </div>
 
           <div class="row g-3 text-start mt-2">
@@ -344,7 +344,7 @@
             </ul>
           </div>
 
-          <p class="mt-4">Also: Stardew Valley, Rock Band, anime, writing, making music, cooking, walks with my wife and son, and two dogs, Duke and Zeke.</p>
+          <p class="mt-4">Also: Stardew Valley, Rock Band, anime, writing, making music, cooking, walks with my wife and two sons, and our dog, Brave.</p>
           <p class="quote">&ldquo;Change is the law of life, and those who look only to the past or present are certain to miss the future.&rdquo; <span class="quote-by">&mdash; John F. Kennedy</span></p>
         </div>
         <span class="col-lg-2"></span>
