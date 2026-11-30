@@ -6,6 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Cody Clark — Backend &amp; Platform Software Engineer</title>
   <meta name="description" content="Cody Clark is a backend and platform software engineer with 6+ years of experience in zero-downtime data migrations, production reliability, and regulated (GDPR/HIPAA) data systems on AWS, TypeScript, Python and PostgreSQL.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23212129'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='28' font-weight='700' fill='%236088f7' text-anchor='middle'%3ECC%3C/text%3E%3C/svg%3E">
   <link rel="canonical" href="https://codyevanclark.com/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Cody Clark — Backend &amp; Platform Software Engineer">
@@ -48,9 +49,11 @@
         <h5 class="h4"></h5>
         <h5 class="text-white py-md-0 py-2 h5"><a href="#about" class="links-nav">About</a></h5>
         <h5 class="text-white py-md-0 py-2 h5"><a href="#experience" class="links-nav">Experience</a></h5>
+        <h5 class="text-white py-md-0 py-2 h5"><a href="#case-study" class="links-nav">Case Study</a></h5>
         <h5 class="text-white py-md-0 py-2 h5"><a href="#projects" class="links-nav">Projects</a></h5>
         <h5 class="text-white py-md-0 py-2 h5"><a href="#technical-skills" class="links-nav">Skills</a></h5>
         <h5 class="text-white py-md-0 py-2 h5"><a href="#education" class="links-nav">Education</a></h5>
+        <h5 class="text-white py-md-0 py-2 h5"><a href="#interests" class="links-nav">Beyond Code</a></h5>
         <h5 class="text-white py-md-0 py-2 h5"><a href="#contact" class="links-nav">Contact</a></h5>
         <h5 class="text-white py-md-0 py-2 h5"><a href="assets/Cody_Clark_Resume.pdf" target="_blank" rel="noopener" class="links-nav">Resume</a></h5>
         <h5 class="h4"></h5>
@@ -71,7 +74,7 @@
           <p class="eyebrow">Senior Software Engineer &middot; Backend / Platform / Data</p>
           <h1 class="hero-name">Cody Clark</h1>
           <p class="hero-lede">I build and stabilize production systems: zero-downtime data migrations, concurrency-safe backends, and compliance-minded data pipelines.</p>
-          <p class="status"><span class="status-dot" aria-hidden="true"></span>Open to backend &amp; platform roles &middot; Roma, TX &middot; Remote</p>
+          <p class="status"><span class="status-dot" aria-hidden="true"></span>Available now &middot; Remote, or in-office from Austin southward</p>
           <div class="hero-actions">
             <a class="btn-p1 btn-p1-primary" href="assets/Cody_Clark_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
             <a class="btn-p1" href="https://www.linkedin.com/in/cevanclark2119" target="_blank" rel="noopener noreferrer">LinkedIn</a>
@@ -107,7 +110,12 @@
           <h2 class="section-title text-center">About</h2>
           <p>Software engineer with 6+ years of experience building, modernizing, and operating production systems across backend, platform, data, and selective frontend work. I'm known for owning ambiguous technical work end to end, especially database modernization, concurrency-safe services, production diagnostics, developer tooling, and regulated data systems.</p>
           <p>My work has spanned regulated industries: iGaming under GDPR, a hospital network under HIPAA, and financial services. The range runs from modernizing a data layer to closing an actively exploited security hole to training the AI models a product depends on.</p>
-          <p>What I want next is a team: shared, production-critical systems where design review and collective ownership are part of the job.</p>
+          <h3 class="sub-title">How I work</h3>
+          <ul class="principles">
+            <li><span class="principle">I take on messy problems.</span> Most of my career has been legacy transformation: RethinkDB to MongoDB, Netezza to Redshift, Informatica to Lambda, Java validation into stored procedures, a legacy REST API into S3/Lambda, string-based permissions into typed RBAC, and a bare Node workflow into a production-mirroring Tilt environment.</li>
+            <li><span class="principle">I change systems while they're running.</span> Users, compliance, and revenue don't pause for a migration, so I stage the work, validate each step, and keep the old path until the new one has earned its place.</li>
+            <li><span class="principle">I want a team.</span> Much of my past work was solo ownership. Next, I want shared, production-critical systems where design review and collective ownership are part of the job.</li>
+          </ul>
         </div>
         <span class="col-lg-3"></span>
       </div>
@@ -181,6 +189,39 @@
       </div>
     </div>
 
+    <!-- Case study -->
+    <div class="parallax-2" id="case-study"></div>
+
+    <div class="container-fluid background-p1 py-5 container-p1">
+      <div class="row page-load">
+        <span class="col-lg-2"></span>
+        <div class="col-lg-8">
+          <h2 class="section-title text-center">Case Study</h2>
+          <h3 class="job-title text-center mb-1">Migrating a live platform's data layer with zero downtime</h3>
+          <p class="job-meta text-center">RethinkDB &rarr; MongoDB &middot; 13 collections &middot; GDPR &middot; Roobet</p>
+
+          <h4 class="sub-title">The problem</h4>
+          <p>A high-traffic, EU-regulated iGaming platform kept user data in 13 RethinkDB collections, each holding hundreds of thousands of records. Those records were continuously active, read and written by live, revenue-critical flows, so there was no maintenance window to hide behind. The data also had to stay GDPR-compliant at every point in the move.</p>
+
+          <h4 class="sub-title">The approach</h4>
+          <p>Each collection went through the same staged process, so any step could be checked before the next one began.</p>
+          <ol class="steps">
+            <li><span class="step-name">Schema</span><span class="step-desc">Create the MongoDB schema and target collection.</span></li>
+            <li><span class="step-name">Dual writes</span><span class="step-desc">Write every change to both stores so new data lands in both.</span></li>
+            <li><span class="step-name">Backfill</span><span class="step-desc">Migration jobs copy existing records into MongoDB.</span></li>
+            <li><span class="step-name">Validate</span><span class="step-desc">Check the new store against the source before trusting it.</span></li>
+            <li><span class="step-name">Read cutover</span><span class="step-desc">Move reads to MongoDB while the legacy path still exists.</span></li>
+            <li><span class="step-name">Retire</span><span class="step-desc">Remove the legacy table once nothing depends on it.</span></li>
+          </ol>
+          <p>Around the process, I added operational safeguards: monitoring for migration and cron-job health in Prometheus and Datadog, plus detection of unmanaged Mongo collections, so drift would surface as an alert rather than as a surprise.</p>
+
+          <h4 class="sub-title">The result</h4>
+          <p>All 13 collections moved to MongoDB with <span class="hl">0 seconds of downtime</span>, and active records stayed available throughout.</p>
+        </div>
+        <span class="col-lg-2"></span>
+      </div>
+    </div>
+
     <!-- Projects -->
     <div class="parallax-2" id="projects"></div>
 
@@ -199,6 +240,7 @@
               <li>Automated monthly inventory exports (xlsx) emailed through Gmail SMTP.</li>
               <li>Docker deployment as a single container on Fly.io, with Cloudflare at the edge.</li>
               <li>Production Square API workarounds discovered against a live account when documented behavior was insufficient: a custom <code>outpost_unit_cost</code> attribute for cost of goods (Square has no such field), a fix for Square appending images instead of prepending them, and sandbox/production credential routing.</li>
+              <li><span class="hl">In progress:</span> a mobile barcode scanner on the admin side to make inventory management faster.</li>
               <li>Preview-by-default maintenance scripts that only write with <code>--apply</code>, and an ESLint, Prettier, and type-check gate before every deploy.</li>
             </ul>
             <p class="tags">
@@ -275,8 +317,34 @@
       <div class="row page-load">
         <span class="col-lg-2"></span>
         <div class="col-lg-8 text-center">
-          <h2 class="section-title">Interests</h2>
-          <p>Tabletop and card games (Magic: The Gathering, Dungeons &amp; Dragons), Stardew Valley and Rock Band, manga (especially One Piece) and anime, writing, making music, cooking, and going on walks with my wife and son, plus a houseful of pets (Emma the sheep, dogs Duke and Zeke, and cats Nekomamushi and Gray).</p>
+          <h2 class="section-title">Beyond the Code</h2>
+          <div class="row g-3 photo-grid">
+            <figure class="col-md-4 col-12"><img src="assets/life/emma.jpg" alt="Cody holding Emma, a black-and-white lamb" width="720" height="720"><figcaption>Emma the sheep, as a lamb</figcaption></figure>
+            <figure class="col-md-4 col-6"><img src="assets/life/neko.jpg" alt="Neko, a tabby cat, napping between two laptops" width="720" height="720"><figcaption>Neko, supervising a pairing session</figcaption></figure>
+            <figure class="col-md-4 col-6"><img src="assets/life/gray.jpg" alt="Gray, a gray cat, sitting on a new monitor still in its box" width="720" height="720"><figcaption>Gray and her 4K pillow</figcaption></figure>
+          </div>
+
+          <div class="row g-3 text-start mt-2">
+            <div class="col-md-6"><div class="fun-card">
+              <h3 class="fun-title">At the Magic table</h3>
+              <p>My current commander is <a href="https://scryfall.com/search?q=%21%22Killian%2C+Decisive+Mentor%22" target="_blank" rel="noopener noreferrer">Killian, Decisive Mentor</a>. I like the subtle table control he brings, redirecting attacks without ruining the fun for everyone else.</p>
+            </div></div>
+            <div class="col-md-6"><div class="fun-card">
+              <h3 class="fun-title">At the D&amp;D table</h3>
+              <p>I play a barbarian: a wall of protection for the rest of the party, and a character who may not be the smartest in the room but is surprisingly quick-witted.</p>
+            </div></div>
+          </div>
+
+          <div class="currently text-start">
+            <h3 class="fun-title">Currently</h3>
+            <ul>
+              <li>Caught up on One Piece</li>
+              <li>Building a mobile barcode scanner for the Outpost admin</li>
+              <li>Working toward a B.A.T. at South Texas College</li>
+            </ul>
+          </div>
+
+          <p class="mt-4">Also: Stardew Valley, Rock Band, anime, writing, making music, cooking, walks with my wife and son, and two dogs, Duke and Zeke.</p>
           <p class="quote">&ldquo;Change is the law of life, and those who look only to the past or present are certain to miss the future.&rdquo; <span class="quote-by">&mdash; John F. Kennedy</span></p>
         </div>
         <span class="col-lg-2"></span>
@@ -291,7 +359,7 @@
         <span class="col-lg-3"></span>
         <div class="col-lg-6 text-center">
           <h2 class="section-title">Contact</h2>
-          <p>I'm looking for backend and platform engineering roles. The best way to reach me is email or LinkedIn.</p>
+          <p>I'm available now for backend, platform, and data engineering roles, remote or in-office from Austin southward. Email or LinkedIn is the best way to reach me.</p>
           <div class="hero-actions justify-content-center">
             <a class="btn-p1 btn-p1-primary" href="mailto:cevanclark2119@gmail.com">cevanclark2119@gmail.com</a>
             <a class="btn-p1" href="https://www.linkedin.com/in/cevanclark2119" target="_blank" rel="noopener noreferrer">LinkedIn</a>
@@ -308,6 +376,7 @@
   <nav class="navbar sticky-bottom background-p1 container-p1 border-bottom-0">
     <div class="container-fluid justify-content-center">
       <a class="navbar-brand links-nav" href="#home">&copy; 2026 Cody Clark</a>
+      <span class="updated">Last updated November 2026</span>
     </div>
   </nav>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
