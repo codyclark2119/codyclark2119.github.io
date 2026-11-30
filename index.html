@@ -4,13 +4,33 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="reset.css">
+  <title>Cody Clark — Backend &amp; Platform Software Engineer</title>
+  <meta name="description" content="Cody Clark is a backend and platform software engineer with 6+ years of experience in zero-downtime data migrations, production reliability, and regulated (GDPR/HIPAA) data systems on AWS, TypeScript, Python and PostgreSQL.">
+  <link rel="canonical" href="https://codyevanclark.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Cody Clark — Backend &amp; Platform Software Engineer">
+  <meta property="og:description" content="Zero-downtime migrations, concurrency-safe backends, and compliance-minded data pipelines.">
+  <meta property="og:url" content="https://codyevanclark.com/">
+  <meta property="og:image" content="https://codyevanclark.com/assets/cody.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Cody Clark",
+    "jobTitle": "Software Engineer — Backend & Platform",
+    "url": "https://codyevanclark.com/",
+    "address": { "@type": "PostalAddress", "addressLocality": "Roma", "addressRegion": "TX", "addressCountry": "US" },
+    "sameAs": [
+      "https://www.linkedin.com/in/cevanclark2119",
+      "https://github.com/codyclark2119"
+    ]
+  }
+  </script>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@300;400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./assets/style.css">
-  <title>Cody Clark</title>
 </head>
 <body>
 
@@ -20,17 +40,19 @@
         <button class="navbar-toggler ms-5" type="button" data-bs-toggle="collapse" data-bs-target="#navbarToggleExternalContent" aria-controls="navbarToggleExternalContent" aria-expanded="false" aria-label="Toggle navigation">
           <span class="navbar-toggler-icon"></span>
         </button>
-        <h1 class="text-center text-light me-5"><a href="#home" class="links-nav">Cody Clark</a></h1>
+        <p class="nav-brand text-center text-light me-5 mb-0"><a href="#home" class="links-nav">Cody Clark</a></p>
       </div>
     </nav>
     <div class="collapse" id="navbarToggleExternalContent">
       <div class="background-p1 p-4 text-center d-md-flex justify-content-md-around">
         <h5 class="h4"></h5>
-        <h5 class="text-white py-md-0 py-3 h4"><a href="#bio" class="links-nav">Bio</a></h5>
-        <h5 class="text-white py-md-0 py-3 h4"><a href="#technical-skills" class="links-nav">Technical Skills</a></h5>
-        <h5 class="text-white py-md-0 py-3 h4"><a href="#interests" class="links-nav">Intrests</a></h5>
-        <h5 class="text-white py-md-0 py-3 h4"><a href="https://drive.google.com/file/d/1QKxK21VMogtEY4q6Z3Hkdk6nqDKdAHDp/view?usp=sharing" class="links-nav">Resume</a></h5>
-        <h5 class="text-white py-md-0 py-3 h4"><a href="https://www.linkedin.com/in/codyclark2119/" class="links-nav">LinkedIn</a></h5>
+        <h5 class="text-white py-md-0 py-2 h5"><a href="#about" class="links-nav">About</a></h5>
+        <h5 class="text-white py-md-0 py-2 h5"><a href="#experience" class="links-nav">Experience</a></h5>
+        <h5 class="text-white py-md-0 py-2 h5"><a href="#projects" class="links-nav">Projects</a></h5>
+        <h5 class="text-white py-md-0 py-2 h5"><a href="#technical-skills" class="links-nav">Skills</a></h5>
+        <h5 class="text-white py-md-0 py-2 h5"><a href="#education" class="links-nav">Education</a></h5>
+        <h5 class="text-white py-md-0 py-2 h5"><a href="#contact" class="links-nav">Contact</a></h5>
+        <h5 class="text-white py-md-0 py-2 h5"><a href="assets/Cody_Clark_Resume.pdf" target="_blank" rel="noopener" class="links-nav">Resume</a></h5>
         <h5 class="h4"></h5>
       </div>
     </div>
@@ -39,77 +61,243 @@
   <div class="parallax" id="home"></div>
 
   <main>
-    <div class="container-fluid background-p1 py-4 container-p1 ">
-      <div class="row page-load ">
+    <!-- Hero -->
+    <div class="container-fluid background-p1 py-4 container-p1">
+      <div class="row page-load">
         <section class="col-lg-3 col-md-9 p-3 mx-md-auto bio d-flex justify-content-center">
-            <img src="assets/cody.jpg" alt="Cody Clark" id="myImg">
+          <img src="assets/cody.jpg" alt="Portrait of Cody Clark" id="myImg" width="360" height="540">
         </section>
-        <span class="col-lg-4 align-self-center">
-          <h3>"Change is the law of life, and those who look only to the past or present are certain to miss the
-            <strong>FUTURE</strong>."
-            <br>-<strong>John F. Kennedy</strong>
-          </h3>
-        </span>
+        <div class="col-lg-6 align-self-center py-4 py-lg-0 hero-copy">
+          <p class="eyebrow">Software Engineer — Backend &amp; Platform</p>
+          <h1 class="hero-name">Cody Clark</h1>
+          <p class="hero-lede">I build and stabilize production systems: zero-downtime data migrations, concurrency-safe backends, and compliance-minded data pipelines.</p>
+          <p class="status"><span class="status-dot" aria-hidden="true"></span>Open to backend &amp; platform roles &middot; Roma, TX &middot; Remote</p>
+          <div class="hero-actions">
+            <a class="btn-p1 btn-p1-primary" href="assets/Cody_Clark_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+            <a class="btn-p1" href="https://www.linkedin.com/in/cevanclark2119" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a class="btn-p1" href="https://github.com/codyclark2119" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="btn-p1" href="mailto:cevanclark2119@gmail.com">Email</a>
+          </div>
+        </div>
+        <span class="col-lg-3"></span>
+      </div>
+    </div>
+
+    <!-- Highlights -->
+    <div class="container-fluid background-p1 py-4 container-p1">
+      <div class="row page-load justify-content-center">
+        <div class="col-lg-10">
+          <div class="row g-3 text-center">
+            <div class="col-6 col-md-3"><div class="stat"><span class="stat-num">0 sec</span><span class="stat-label">downtime migrating 13 collections from RethinkDB to MongoDB</span></div></div>
+            <div class="col-6 col-md-3"><div class="stat"><span class="stat-num">3,000+</span><span class="stat-label">cameras streaming through an ingestion pipeline I owned</span></div></div>
+            <div class="col-6 col-md-3"><div class="stat"><span class="stat-num">~$1,000/mo</span><span class="stat-label">saved by redesigning an ingestion service on S3 and Lambda</span></div></div>
+            <div class="col-6 col-md-3"><div class="stat"><span class="stat-num">14%</span><span class="stat-label">sales increase I contributed to by automating reporting, enabling per-camera pricing</span></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- About -->
+    <div class="parallax-2" id="about"></div>
+
+    <div class="container-fluid background-p1 py-5 container-p1">
+      <div class="row page-load">
+        <span class="col-lg-3"></span>
+        <div class="col-lg-6">
+          <h2 class="section-title text-center">About</h2>
+          <p>Backend engineer with 6+ years across high-traffic platforms and large-scale data migration. I specialize in zero-downtime migrations, platform stability, and production reliability using AWS, TypeScript, Python, and PostgreSQL.</p>
+          <p>My work has spanned regulated industries: iGaming under GDPR, a hospital network under HIPAA, and financial services. I like owning a problem end to end, from modernizing a data layer to closing an actively exploited security hole to training the AI models a product depends on.</p>
+          <p>What I want next is a team: shared, production-critical systems where design review and collective ownership are part of the job.</p>
+        </div>
+        <span class="col-lg-3"></span>
+      </div>
+    </div>
+
+    <!-- Experience -->
+    <div class="parallax-2" id="experience"></div>
+
+    <div class="container-fluid background-p1 py-5 container-p1">
+      <div class="row page-load">
+        <span class="col-lg-2"></span>
+        <div class="col-lg-8">
+          <h2 class="section-title text-center">Experience</h2>
+
+          <article class="job">
+            <h3 class="job-title">Software Engineer II, Backend &amp; Platform Stability</h3>
+            <p class="job-meta"><span class="company">Roobet</span> &middot; Remote &middot; 03/2024 – 05/2026</p>
+            <p class="job-frame">Backend and platform stability for a high-traffic, GDPR-regulated iGaming platform.</p>
+            <ul>
+              <li>Led a zero-downtime migration of 13 collections, each holding hundreds of thousands of user records, from RethinkDB to MongoDB under GDPR. The platform needed every record continuously active, and downtime came to 0 seconds.</li>
+              <li>Hardened a previously exploited game-seed reveal vector, where a race condition could expose a seed and let users predict game outcomes. The fix combined a Prometheus-monitored fetch layer with Cloudflare IP tracking and device fingerprinting, blocking the exploit and surfacing endpoint abuse.</li>
+              <li>Designed an ioredis-backed mutex locking system that eliminated race conditions across concurrent transactions in revenue-critical betting flows.</li>
+              <li>Refactored a string-based admin RBAC system into a strongly-typed TypeScript structure that enables request-level GraphQL permission checks, and enforced codebase-wide TypeScript and ESLint rules that cut runtime compilation incidents.</li>
+              <li>Consolidated 9 in-house games into a unified monorepo with automated Changesets versioning, and re-architected GitHub Actions with parallel quality gates and dependency caching, cutting build times by about 2 minutes per pull request.</li>
+              <li>Improved the local development environment by emulating a Kubernetes pod structure with Tilt, so developers deploy locally exactly as production does.</li>
+            </ul>
+            <p class="tags">
+              <span class="chip">TypeScript</span><span class="chip">GraphQL</span><span class="chip">MongoDB</span><span class="chip">RethinkDB</span><span class="chip">Redis</span><span class="chip">Prometheus</span><span class="chip">Cloudflare</span><span class="chip">GitHub Actions</span><span class="chip">Tilt</span>
+            </p>
+          </article>
+
+          <article class="job">
+            <h3 class="job-title">Software Engineer II, Backend &amp; AI Platform</h3>
+            <p class="job-meta"><span class="company">Evolon</span> &middot; Remote &middot; 11/2021 – 03/2024</p>
+            <p class="job-frame">Backend and AI platform work for a nationwide video-analytics product.</p>
+            <ul>
+              <li>Trained and validated AI video models for nationwide people and vehicle detection across day/night, weather, and indoor/outdoor conditions. I was the sole owner of the thermal imaging model, which improved motion-detection accuracy by 9%.</li>
+              <li>Owned monitoring, database management, and request routing for a camera ingestion pipeline handling 3,000+ cameras streaming around the clock, each with its own validation and settings structure driving per-user alerts.</li>
+              <li>Modernized a legacy TypeScript REST API into an AWS S3/Lambda microservice with single-file, chunked, and URL-based ingestion, cutting parallel container costs by about $1,000 a month and eliminating on-disk memory overflow incidents.</li>
+              <li>Co-led backend development of a customer-facing platform linking diverse camera types to the AWS ingestion pipeline, shipping with positive feedback on usability and metric visibility.</li>
+              <li>Automated the PostgreSQL reporting pipeline from a manual Python process into scheduled stored procedures tracking ingestion, sales, and costs. This contributed to a 14% sales increase and enabled a per-clip to per-camera pricing shift.</li>
+            </ul>
+            <p class="tags">
+              <span class="chip">TypeScript</span><span class="chip">Python</span><span class="chip">AWS Lambda</span><span class="chip">S3</span><span class="chip">PostgreSQL</span><span class="chip">Prometheus</span><span class="chip">AI/ML</span>
+            </p>
+          </article>
+
+          <article class="job">
+            <h3 class="job-title">Software Developer, Data Migration &amp; ETL</h3>
+            <p class="job-meta"><span class="company">TEKsystems Global Services</span> &middot; Remote &middot; 09/2020 – 09/2021</p>
+            <p class="job-frame">Data migration and ETL for healthcare and financial-services clients.</p>
+            <ul>
+              <li>Independently built a Java migration utility moving hospital-network data from Netezza to Amazon Redshift under HIPAA compliance, with encryption in transit and hash-based integrity validation against the source tables.</li>
+              <li>Developed a Python AWS Lambda pipeline for daily financial scrapes into Snowflake, engineered as a cost-reducing replacement for an Informatica PowerCenter workflow.</li>
+              <li>Converted hundreds of Java validation methods into PostgreSQL stored procedures, authoring ANTLR parsing rules for edge cases.</li>
+            </ul>
+            <p class="tags">
+              <span class="chip">Java</span><span class="chip">Python</span><span class="chip">AWS Lambda</span><span class="chip">Snowflake</span><span class="chip">Redshift</span><span class="chip">Netezza</span><span class="chip">ANTLR</span><span class="chip">HIPAA</span>
+            </p>
+          </article>
+
+          <article class="job job-compact">
+            <h3 class="job-title">Teaching Assistant &amp; Substitute Instructor</h3>
+            <p class="job-meta"><span class="company">2U (edX)</span> &middot; Dallas, TX &middot; 06/2019 – 01/2022</p>
+            <p>Taught JavaScript, APIs, OOP, testing, Git, React, MySQL, MongoDB, and Python, and achieved the highest cohort retention rates for 3 years.</p>
+          </article>
+        </div>
         <span class="col-lg-2"></span>
       </div>
     </div>
 
-    <div class="parallax-2" id="bio"></div>
+    <!-- Projects -->
+    <div class="parallax-2" id="projects"></div>
 
-    <div class="container-fluid background-p1 py-5 container-p1" >
-      <div class="row page-load ">
-        <span class="col-lg-3"></span>
-        <div class="col-lg-6 text-center">
-          <h4><strong>Bio:</strong></h4>
-          <p>Full Stack Web Developer who is passionate about Back End Python and AI development, adaptable to changes, and is a detail oriented programmer. A fast learner who is interested in constantly expanding his knowledge and skills to develop user friendly applications.</p>
+    <div class="container-fluid background-p1 py-5 container-p1">
+      <div class="row page-load">
+        <span class="col-lg-2"></span>
+        <div class="col-lg-8">
+          <h2 class="section-title text-center">Projects</h2>
+
+          <article class="job">
+            <h3 class="job-title">The Outpost Games</h3>
+            <p class="job-meta"><span class="company">Full-stack project</span> &middot; Live in production &middot; Rio Grande City, TX</p>
+            <p class="job-frame">A production Vue 3 and Node/Express app for a local trading-card-game shop, with an admin panel built on top of the shop's live Square POS.</p>
+            <ul>
+              <li>Redis-backed admin panel with a live Square POS integration covering catalog, inventory, and sales reporting.</li>
+              <li>Automated monthly inventory export (xlsx) emailed through Gmail SMTP.</li>
+              <li>Deployed as a single container on Fly.io behind Cloudflare.</li>
+              <li>Square API workarounds discovered against a live account: a custom <code>outpost_unit_cost</code> attribute for cost of goods (Square has no such field), a fix for Square appending images instead of prepending them, and sandbox/production credential routing.</li>
+              <li>Preview-by-default maintenance scripts that only write with <code>--apply</code>, and an ESLint, Prettier, and type-check gate before every deploy.</li>
+            </ul>
+            <p class="tags">
+              <span class="chip">Vue 3</span><span class="chip">TypeScript</span><span class="chip">Vite</span><span class="chip">Tailwind</span><span class="chip">Pinia</span><span class="chip">Node/Express</span><span class="chip">Redis</span><span class="chip">Square API</span><span class="chip">Docker</span><span class="chip">Fly.io</span><span class="chip">Cloudflare</span>
+            </p>
+            <p class="mb-0"><a class="btn-p1 btn-p1-primary" href="https://outpostgamesrgv.com" target="_blank" rel="noopener noreferrer">Visit the live site</a></p>
+          </article>
         </div>
-        <span class="col-lg-3"></span>
+        <span class="col-lg-2"></span>
       </div>
     </div>
 
+    <!-- Skills -->
     <div class="parallax-2" id="technical-skills"></div>
 
-    <div class="container-fluid background-p1 py-5 container-p1" >
-      <div class="row page-load ">
+    <div class="container-fluid background-p1 py-5 container-p1">
+      <div class="row page-load">
         <span class="col-lg-1"></span>
         <div class="col-lg-10">
-          <h4><strong>Technical Skills:</strong></h4>
-          <div class="row">
-            <div class="col-md-1 col-4"><img class="tech" src="assets/skills/python.png" alt="python"></div>
-            <div class="col-md-1 col-4"><img class="tech" src="assets/skills/react.png" alt="react"></div>
-            <div class="col-md-1 col-4"><img class="tech" src="assets/skills/java.png" alt="java"></div>
-            <div class="col-md-1 col-4"><img class="tech" src="assets/skills/js.png" alt="javascript"></div>
-            <div class="col-md-1 col-4"><img class="tech" src="assets/skills/antlr.png" alt="antlr4"></div>
-            <div class="col-md-1 col-4"><img class="tech" src="assets/skills/mysql.png" alt="mysql"></div>
-            <div class="col-md-1 col-4"><img class="tech" src="assets/skills/sequelize.png" alt="sequelize"></div>
-            <div class="col-md-1 col-4"><img class="tech" src="assets/skills/mongodb.png" alt="mongodb"></div>
-            <div class="col-md-1 col-4"><img class="tech" src="assets/skills/mongoose.png" alt="mongoose"></div>
-            <div class="col-md-1 col-4"><img class="tech" src="assets/skills/node.png" alt="nodejs"></div>
-            <div class="col-md-1 col-4"><img class="tech" src="assets/skills/heroku.png" alt="heroku"></div>
-            <div class="col-md-1 col-4"><img class="tech" src="assets/skills/git.png" alt="git"></div>
+          <h2 class="section-title text-center">Technical Skills</h2>
+          <div class="row justify-content-center mb-4">
+            <div class="col-md-1 col-3"><img class="tech" src="assets/skills/js.png" alt="JavaScript" title="JavaScript"></div>
+            <div class="col-md-1 col-3"><img class="tech" src="assets/skills/node.png" alt="Node.js" title="Node.js"></div>
+            <div class="col-md-1 col-3"><img class="tech" src="assets/skills/python.png" alt="Python" title="Python"></div>
+            <div class="col-md-1 col-3"><img class="tech" src="assets/skills/java.png" alt="Java" title="Java"></div>
+            <div class="col-md-1 col-3"><img class="tech" src="assets/skills/mongodb.png" alt="MongoDB" title="MongoDB"></div>
+            <div class="col-md-1 col-3"><img class="tech" src="assets/skills/aws.png" alt="AWS" title="AWS"></div>
+            <div class="col-md-1 col-3"><img class="tech" src="assets/skills/antlr.png" alt="ANTLR" title="ANTLR"></div>
+            <div class="col-md-1 col-3"><img class="tech" src="assets/skills/git.png" alt="Git" title="Git"></div>
           </div>
+          <dl class="skill-groups">
+            <div class="skill-group"><dt>Languages</dt><dd>TypeScript, JavaScript, Python, Java, SQL</dd></div>
+            <div class="skill-group"><dt>Architecture &amp; Data</dt><dd>Distributed systems, REST, GraphQL, event-driven services, ETL, database migration, schema design</dd></div>
+            <div class="skill-group"><dt>Databases</dt><dd>PostgreSQL, MongoDB, Redis (ioredis), RethinkDB, Snowflake, Amazon Redshift, Netezza</dd></div>
+            <div class="skill-group"><dt>Cloud &amp; Delivery</dt><dd>AWS (Lambda, S3), Docker, Cloudflare, GitHub Actions, monorepo (Changesets), Tilt</dd></div>
+            <div class="skill-group"><dt>Observability &amp; Compliance</dt><dd>Datadog, Prometheus, GDPR, HIPAA, encryption in transit, integrity validation</dd></div>
+            <div class="skill-group"><dt>AI/ML</dt><dd>Model training and validation, AI-assisted development (Claude Code)</dd></div>
+          </dl>
         </div>
         <span class="col-lg-1"></span>
       </div>
     </div>
 
+    <!-- Education -->
+    <div class="parallax-2" id="education"></div>
+
+    <div class="container-fluid background-p1 py-5 container-p1">
+      <div class="row page-load">
+        <span class="col-lg-3"></span>
+        <div class="col-lg-6">
+          <h2 class="section-title text-center">Education</h2>
+          <ul class="edu">
+            <li><span class="edu-name">B.A.T., Computer and Information Technologies</span><span class="edu-meta">South Texas College &middot; expected 12/2027</span></li>
+            <li><span class="edu-name">A.A.S., Computer Science</span><span class="edu-meta">South Texas College &middot; 2026</span></li>
+            <li><span class="edu-name">Certificate, Full-Stack Web Development</span><span class="edu-meta">Southern Methodist University &middot; 2018</span></li>
+          </ul>
+        </div>
+        <span class="col-lg-3"></span>
+      </div>
+    </div>
+
+    <!-- Interests -->
     <div class="parallax-2" id="interests"></div>
 
-    <div class="container-fluid background-p1 py-5 container-p1" >
-      <div class="row page-load ">
-        <span class="col-lg-1"></span>
-        <div class="col-lg-10 text-center">
-          <h4><strong>interests:</strong></h4>
-          <p>Gaming (Video games, Card games, and Roleplaying games), Making Music, Cooking, Playing with my Pets (Emma - Sheep, Duke and Zeke - Dogs, and Nekomamushi and Gray - Cats), Reading Books (Manga, Sci-Fi, and Fantasy) and Going on walks with my Wife and Son!</p>
+    <div class="container-fluid background-p1 py-5 container-p1">
+      <div class="row page-load">
+        <span class="col-lg-2"></span>
+        <div class="col-lg-8 text-center">
+          <h2 class="section-title">Interests</h2>
+          <p>Magic: The Gathering and other card and roleplaying games, anime and manga, sci-fi and fantasy, writing, making music, cooking, and going on walks with my wife and son, plus a houseful of pets (Emma the sheep, dogs Duke and Zeke, and cats Nekomamushi and Gray).</p>
+          <p class="quote">&ldquo;Change is the law of life, and those who look only to the past or present are certain to miss the future.&rdquo; <span class="quote-by">&mdash; John F. Kennedy</span></p>
         </div>
-        <span class="col-lg-1"></span>
+        <span class="col-lg-2"></span>
+      </div>
+    </div>
+
+    <!-- Contact -->
+    <div class="parallax-2" id="contact"></div>
+
+    <div class="container-fluid background-p1 py-5 container-p1">
+      <div class="row page-load">
+        <span class="col-lg-3"></span>
+        <div class="col-lg-6 text-center">
+          <h2 class="section-title">Contact</h2>
+          <p>I'm looking for backend and platform engineering roles. The best way to reach me is email or LinkedIn.</p>
+          <div class="hero-actions justify-content-center">
+            <a class="btn-p1 btn-p1-primary" href="mailto:cevanclark2119@gmail.com">cevanclark2119@gmail.com</a>
+            <a class="btn-p1" href="https://www.linkedin.com/in/cevanclark2119" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a class="btn-p1" href="https://github.com/codyclark2119" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="btn-p1" href="assets/Cody_Clark_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+          </div>
+        </div>
+        <span class="col-lg-3"></span>
       </div>
     </div>
   </main>
+
   <div class="parallax-2"></div>
   <nav class="navbar sticky-bottom background-p1 container-p1 border-bottom-0">
     <div class="container-fluid justify-content-center">
-      <a class="navbar-brand links-nav" href="#home">™Cody Clark</a>
+      <a class="navbar-brand links-nav" href="#home">&copy; 2026 Cody Clark</a>
     </div>
   </nav>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>

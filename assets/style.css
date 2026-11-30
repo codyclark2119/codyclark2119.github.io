@@ -1,14 +1,44 @@
+:root {
+  --bg: #212129;
+  --bg-raised: #2a2a34;
+  --border: #4c5265;
+  --accent: rgb(96, 136, 247);
+  --text: #e8e9ee;
+  --muted: #a9adbb;
+}
+
 body, html {
   height: 100%;
   color: white;
   font-family: 'Roboto Mono', monospace;
 }
 
-strong{
+body {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  background-color: var(--bg);
+}
+
+p, li, dd {
+  color: var(--text);
+}
+
+a {
+  color: var(--accent);
+}
+
+strong,
+.section-title {
   font-weight: 200;
   font-style: italic;
-  color: rgb(96, 136, 247);
+  color: var(--accent);
   text-transform: uppercase;
+}
+
+.section-title {
+  font-size: 1.5rem;
+  letter-spacing: 0.04em;
+  margin-bottom: 1.75rem;
 }
 
 .tech {
@@ -17,12 +47,12 @@ strong{
 }
 
 .background-p1 {
-  background-color: #212129;
+  background-color: var(--bg);
 }
 
 .page-load {
   opacity: 0;
-  animation: page-load ease 5s;
+  animation: page-load ease 1.2s;
   animation-iteration-count: 1;
   animation-fill-mode: forwards;
 }
@@ -43,9 +73,14 @@ strong{
   animation-fill-mode: forwards;
 }
 
+.nav-brand {
+  font-size: 2rem;
+  font-weight: 500;
+}
+
 .parallax {
   background-image: url("./background.jpg");
-  min-height: 180px; 
+  min-height: 180px;
   background-attachment: fixed;
   background-position: center;
   background-repeat: no-repeat;
@@ -54,19 +89,20 @@ strong{
 
 .parallax-2 {
   background-image: url("./background.jpg");
-  min-height: 250px; 
+  min-height: 140px;
   background-attachment: fixed;
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
+  scroll-margin-top: 56px;
 }
 
 .container-p1 {
-  border-top: 5px solid	#4c5265;
-  border-bottom: 5px solid	#4c5265;
+  border-top: 5px solid var(--border);
+  border-bottom: 5px solid var(--border);
 }
 
-.bio{
+.bio {
   background-image: linear-gradient(transparent, transparent, rgb(76,82,101));
   opacity : 0.85;
   border-radius: 120px;
@@ -77,7 +113,249 @@ strong{
 #myImg {
   height: 85%;
   width: 90%;
+  object-fit: cover;
   border-radius: 120px;
+}
+
+/* Hero */
+.eyebrow {
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.8rem;
+  margin-bottom: 0.25rem;
+}
+
+.hero-name {
+  font-size: clamp(2.25rem, 6vw, 3.5rem);
+  font-weight: 500;
+  line-height: 1.1;
+  margin-bottom: 1rem;
+}
+
+.hero-lede {
+  font-size: 1.1rem;
+  max-width: 34rem;
+}
+
+.status {
+  color: var(--muted);
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.status-dot {
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+  background: #3ecf8e;
+  box-shadow: 0 0 0 0.25rem rgba(62, 207, 142, 0.18);
+  flex: none;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+.btn-p1 {
+  display: inline-block;
+  padding: 0.5rem 1.1rem;
+  border: 1px solid var(--border);
+  border-radius: 0.4rem;
+  color: white;
+  text-decoration: none;
+  font-size: 0.85rem;
+  transition: border-color .2s, background-color .2s, color .2s;
+}
+
+.btn-p1:hover,
+.btn-p1:focus-visible {
+  border-color: var(--accent);
+  color: white;
+  background-color: rgba(96, 136, 247, 0.12);
+}
+
+.btn-p1-primary {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: #10131c;
+  font-weight: 500;
+}
+
+.btn-p1-primary:hover,
+.btn-p1-primary:focus-visible {
+  background-color: rgb(125, 158, 250);
+  border-color: rgb(125, 158, 250);
+  color: #10131c;
+}
+
+/* Highlight stats */
+.stat {
+  height: 100%;
+  padding: 1rem 0.75rem;
+  background: var(--bg-raised);
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+}
+
+.stat-num {
+  display: block;
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: var(--accent);
+  line-height: 1.2;
+}
+
+.stat-label {
+  display: block;
+  margin-top: 0.4rem;
+  font-size: 0.75rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+/* Experience and projects */
+.job {
+  padding: 0 0 0 1.25rem;
+  margin-bottom: 2.5rem;
+  border-left: 3px solid var(--border);
+}
+
+.job:last-child {
+  margin-bottom: 0;
+}
+
+.job-title {
+  font-size: 1.15rem;
+  font-weight: 500;
+  margin: 0;
+}
+
+.job-meta {
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin: 0.15rem 0 0.75rem;
+}
+
+.job-meta .company {
+  color: var(--accent);
+}
+
+.job-frame {
+  font-style: italic;
+  color: var(--muted);
+}
+
+.job ul {
+  padding-left: 1.1rem;
+}
+
+.job li {
+  margin-bottom: 0.55rem;
+}
+
+.job-compact p:last-child {
+  margin-bottom: 0;
+}
+
+code {
+  color: #9db8ff;
+  background: rgba(96, 136, 247, 0.12);
+  padding: 0.05rem 0.3rem;
+  border-radius: 0.25rem;
+  font-size: 0.85em;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.5rem 0 0;
+}
+
+.job .tags {
+  margin-bottom: 1rem;
+}
+
+.chip {
+  display: inline-block;
+  padding: 0.1rem 0.6rem;
+  font-size: 0.75rem;
+  line-height: 1.6;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--bg-raised);
+}
+
+/* Skills */
+.skill-groups {
+  margin: 0;
+}
+
+.skill-group {
+  display: grid;
+  grid-template-columns: minmax(10rem, 14rem) 1fr;
+  gap: 0.25rem 1.5rem;
+  padding: 0.75rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.skill-group:last-child {
+  border-bottom: 1px solid var(--border);
+}
+
+.skill-group dt {
+  font-weight: 500;
+  color: var(--accent);
+}
+
+.skill-group dd {
+  margin: 0;
+}
+
+/* Education */
+.edu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.edu li {
+  padding: 0.75rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.edu li:last-child {
+  border-bottom: 1px solid var(--border);
+}
+
+.edu-name {
+  display: block;
+  font-weight: 500;
+}
+
+.edu-meta {
+  display: block;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+/* Quote */
+.quote {
+  margin-top: 2rem;
+  font-style: italic;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.quote-by {
+  font-style: normal;
 }
 
 @keyframes page-load {
@@ -112,5 +390,56 @@ strong{
   to {
     text-decoration: none;
     color: white;
+  }
+}
+
+@media (max-width: 991.98px) {
+  /* Fixed backgrounds are unreliable on touch browsers */
+  .parallax,
+  .parallax-2 {
+    background-attachment: scroll;
+  }
+
+  .bio {
+    max-width: 320px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-copy {
+    text-align: center;
+  }
+
+  .hero-lede {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .status,
+  .hero-copy .hero-actions {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .skill-group {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-load {
+    animation: none;
+    opacity: 1;
+  }
+
+  .links-nav,
+  .links-nav:hover {
+    animation: none;
+  }
+
+  .links-nav:hover {
+    text-decoration: underline;
+    color: var(--accent);
   }
 }
